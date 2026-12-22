@@ -1,0 +1,519 @@
+{
+  "chain": 61999,
+  "sha256": "3217ec6b0398e312c2c4e0c10ff9ffec12858a9ac115db970704ac8ef8bc272a",
+  "accounts": [
+    "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+    "0x725189536Db89612A6d8598a8778DF5EE0eF8B59",
+    "0x445B79591788385190A19B702a801dAA829F1BD2",
+    "0x94F5B2af55E2c658b074a1b56F1dA717F096f5Bc"
+  ],
+  "transactions": {
+    "deploy": {
+      "hash": "0xe0a93b38e6ffc47f09d9ad53e8cdb1ecc80c196ae0cea6777bc0a2377c260ffb",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      },
+      "method": "deploy",
+      "args": [],
+      "observations": []
+    },
+    "open": {
+      "hash": "0x398113ef30a0bb2662a23aa9bbb456e68e559039913166cc642340c1bab8c9ef",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      },
+      "method": "convene",
+      "args": [
+        "0x725189536Db89612A6d8598a8778DF5EE0eF8B59",
+        "0x445B79591788385190A19B702a801dAA829F1BD2",
+        15,
+        9,
+        20
+      ],
+      "observations": []
+    },
+    "outsider": {
+      "hash": "0x0423781078456c4397b364c118e6ed46b9daee440f0226ad40949a46370ff0c2",
+      "state": "FINALIZED",
+      "execution": "ERROR",
+      "from": "0x94F5B2af55E2c658b074a1b56F1dA717F096f5Bc",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      },
+      "error": "Open round membership required",
+      "method": "propose",
+      "args": [
+        1,
+        "Fund the garden."
+      ],
+      "observations": []
+    },
+    "chair": {
+      "hash": "0x1d0d5888779112720b5c7d6d5b15ff99ba4c3620e1ec7b689cc34843452f6420",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "method": "propose",
+      "args": [
+        1,
+        "Fund the vegetable garden and the book exchange. I oppose funding benches."
+      ],
+      "observations": [
+        "110"
+      ]
+    },
+    "stale": {
+      "hash": "0x01088153c5228ee1d035b95b597641cb49187d00073b81f86edd42c59ba8a7eb",
+      "state": "FINALIZED",
+      "execution": "ERROR",
+      "from": "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+      },
+      "error": "Review current ballot first",
+      "method": "confirm",
+      "args": [
+        1,
+        "111"
+      ],
+      "observations": []
+    },
+    "chairSigns": {
+      "hash": "0xea3b48041b73dbf4f0a82ea2e83812832c3fb69d61e602740bf5529fe012ba6b",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "method": "confirm",
+      "args": [
+        1,
+        "110"
+      ],
+      "observations": []
+    },
+    "duplicate": {
+      "hash": "0xca9462c9aaa034eeda2f56773f90968ab52766b8bba3a12a160b7dfbcee48b4e",
+      "state": "FINALIZED",
+      "execution": "ERROR",
+      "from": "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      },
+      "error": "Ballot already confirmed",
+      "method": "confirm",
+      "args": [
+        1,
+        "110"
+      ],
+      "observations": []
+    },
+    "member": {
+      "hash": "0xeed71d4ddf3599bd16956674614e083c0464d5ca1786a6c5c7aeae57ec187ce6",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x725189536Db89612A6d8598a8778DF5EE0eF8B59",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "timeout",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree"
+      },
+      "method": "propose",
+      "args": [
+        1,
+        "I vote to fund only the vegetable garden."
+      ],
+      "observations": [
+        "100"
+      ]
+    },
+    "memberSigns": {
+      "hash": "0xcedc6f3f57f520b7df20d4421a79b61c0b497367d72763b7058a1b9f3ec2e88c",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x725189536Db89612A6d8598a8778DF5EE0eF8B59",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      },
+      "method": "confirm",
+      "args": [
+        1,
+        "100"
+      ],
+      "observations": []
+    },
+    "finalMember": {
+      "hash": "0xc8310257f74baf45e9454a1c39bf46ee65dfe7188b889d0fb96f8e79c58298e1",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x445B79591788385190A19B702a801dAA829F1BD2",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+      },
+      "method": "propose",
+      "args": [
+        1,
+        "Fund the free book exchange and the public benches. Do not fund the garden."
+      ],
+      "observations": [
+        "011"
+      ]
+    },
+    "close": {
+      "hash": "0xc6fb3a067065db7feadfe5f2dbe51c3a1a306a2d27f96f5ac3aa80c2d16241de",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x445B79591788385190A19B702a801dAA829F1BD2",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      },
+      "method": "confirm",
+      "args": [
+        1,
+        "011"
+      ],
+      "observations": []
+    },
+    "anotherRound": {
+      "hash": "0x78d35ee73e9b716a5230eb6f2392b7bf59ae2e92da02586672e683aea343d199",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x725189536Db89612A6d8598a8778DF5EE0eF8B59",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      },
+      "method": "convene",
+      "args": [
+        "0x445B79591788385190A19B702a801dAA829F1BD2",
+        "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+        8,
+        10,
+        15
+      ],
+      "observations": []
+    },
+    "abstain": {
+      "hash": "0xec0248a4f0d9e801b2f02f4618954736b136285cbc12ee30fab5a56acf23874b",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x445B79591788385190A19B702a801dAA829F1BD2",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "method": "propose",
+      "args": [
+        2,
+        "I abstain on all three projects. I support no spending."
+      ],
+      "observations": [
+        "000"
+      ]
+    },
+    "abstainSigns": {
+      "hash": "0x574bcdae13d0a8571774884234bbe7681fff74b746465fe03f4b455df3b14c43",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x445B79591788385190A19B702a801dAA829F1BD2",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      },
+      "method": "confirm",
+      "args": [
+        2,
+        "000"
+      ],
+      "observations": []
+    },
+    "booksOnly": {
+      "hash": "0xf1fab52732e66850e454550070eced701794a60015c4dd5de594aa670b445fc1",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x725189536Db89612A6d8598a8778DF5EE0eF8B59",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      },
+      "method": "propose",
+      "args": [
+        2,
+        "I approve funding only the free book exchange."
+      ],
+      "observations": [
+        "010"
+      ]
+    },
+    "booksSign": {
+      "hash": "0xb2061ebcdde6d1dc29d55ff8df0d316b077d85e877547999545d76721beb4074",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x725189536Db89612A6d8598a8778DF5EE0eF8B59",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      },
+      "method": "confirm",
+      "args": [
+        2,
+        "010"
+      ],
+      "observations": []
+    },
+    "benchesOnly": {
+      "hash": "0x0b886aac9171b03b5e6f97806f02db5f8de2dd5aa199bfd869692328d8e7249b",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "method": "propose",
+      "args": [
+        2,
+        "I approve funding only the public benches."
+      ],
+      "observations": [
+        "001"
+      ]
+    },
+    "benchesSign": {
+      "hash": "0x320083c009bc77cbb4ab15403d997120ccd53d9b2f775b9b0cd4a921c299fba2",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      },
+      "method": "confirm",
+      "args": [
+        2,
+        "001"
+      ],
+      "observations": []
+    }
+  },
+  "reads": [
+    {
+      "method": "get_round",
+      "args": [
+        1
+      ],
+      "value": {
+        "id": 1,
+        "seats": [
+          "0xE4141E5cD8daB28A715c7214d051F1f634439434",
+          "0x725189536Db89612A6d8598a8778DF5EE0eF8B59",
+          "0x445B79591788385190A19B702a801dAA829F1BD2"
+        ],
+        "costs": [
+          15,
+          9,
+          20
+        ],
+        "ballots": [
+          {
+            "note": "Fund the vegetable garden and the book exchange. I oppose funding benches.",
+            "mask": "110",
+            "signed": true
+          },
+          {
+            "note": "I vote to fund only the vegetable garden.",
+            "mask": "100",
+            "signed": true
+          },
+          {
+            "note": "Fund the free book exchange and the public benches. Do not fund the garden.",
+            "mask": "011",
+            "signed": true
+          }
+        ],
+        "state": "FUNDED",
+        "allocation": {
+          "funded": [
+            {
+              "project": "books",
+              "charges": [
+                5,
+                0,
+                4
+              ],
+              "cost": 9
+            },
+            {
+              "project": "garden",
+              "charges": [
+                7,
+                8,
+                0
+              ],
+              "cost": 15
+            }
+          ],
+          "remaining": [
+            0,
+            4,
+            8
+          ],
+          "unfunded": [
+            "benches"
+          ]
+        }
+      }
+    },
+    {
+      "method": "get_round",
+      "args": [
+        2
+      ],
+      "value": {
+        "id": 2,
+        "seats": [
+          "0x725189536Db89612A6d8598a8778DF5EE0eF8B59",
+          "0x445B79591788385190A19B702a801dAA829F1BD2",
+          "0xE4141E5cD8daB28A715c7214d051F1f634439434"
+        ],
+        "costs": [
+          8,
+          10,
+          15
+        ],
+        "ballots": [
+          {
+            "note": "I approve funding only the free book exchange.",
+            "mask": "010",
+            "signed": true
+          },
+          {
+            "note": "I abstain on all three projects. I support no spending.",
+            "mask": "000",
+            "signed": true
+          },
+          {
+            "note": "I approve funding only the public benches.",
+            "mask": "001",
+            "signed": true
+          }
+        ],
+        "state": "FUNDED",
+        "allocation": {
+          "funded": [
+            {
+              "project": "books",
+              "charges": [
+                10,
+                0,
+                0
+              ],
+              "cost": 10
+            }
+          ],
+          "remaining": [
+            2,
+            12,
+            12
+          ],
+          "unfunded": [
+            "garden",
+            "benches"
+          ]
+        }
+      }
+    }
+  ],
+  "address": "0x626296a1d9452e11a8f25959845B87268F5d6D35"
+}

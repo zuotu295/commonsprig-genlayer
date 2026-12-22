@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CommonSprig · Neighborhood assembly</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="./" class="logo"><span>✽</span> CommonSprig</a
+      ><button id="wallet" data-label="Join with wallet">Join with wallet</button>
+    </header>
+    <main>
+      <section class="cover">
+        <div class="story">
+          <small>Neighborhood assembly</small>
+          <h1>Where should<br />we <em>grow?</em></h1>
+          <p>
+            Three neighbors. Twelve credits each. Choose what to grow together, one shared budget at a time.
+          </p>
+          <div class="actions">
+            <button id="start">Start a round <b>＋</b></button><a href="#round">View results ↓</a>
+          </div>
+        </div>
+        <div class="island">
+          <img
+            src="./src/garden.webp"
+            alt="A pocket garden with two neighbors, benches and a book exchange"
+          />
+        </div>
+      </section>
+      <section id="round">
+        <div class="tools">
+          <div>
+            <small id="phase"></small>
+            <h2 id="heading">Assembly</h2>
+          </div>
+          <form id="find">
+            <label>Round <input type="number" id="number" min="1" max="9999999" required value="1" /></label
+            ><button>Open</button><button type="button" id="last">Latest</button>
+          </form>
+        </div>
+        <p id="sync" role="status"></p>
+        <div id="projects"></div>
+        <section id="voting" hidden>
+          <h3>Your ballot</h3>
+          <form id="vote">
+            <label
+              >Which proposals should receive credits?
+              <textarea
+                id="note"
+                minlength="8"
+                maxlength="400"
+                required
+                placeholder="I support the book exchange and seating, but not the vegetable garden."
+              ></textarea>
+            </label>
+            <button>Interpret my ballot</button>
+          </form>
+          <p id="review"></p>
+          <button id="confirm">Confirm approvals</button>
+        </section>
+        <h3>Member ledger</h3>
+        <div id="members"></div>
+        <details>
+          <summary>How credits are spent</summary>
+          <p>
+            Write your support in your own words. GenLayer validators must agree on which proposals you
+            clearly approve. Check the result and sign it. You can rewrite a ballot before signing. The third
+            confirmation triggers allocation.
+          </p>
+          <p>
+            Each proposal needs enough remaining credits from its supporters. The smallest affordable equal
+            contribution cap wins first. Credits are collected one at a time in seat order. Ties follow the
+            displayed project order. Credits represent community decisions and have no cash value.
+          </p>
+        </details>
+        <details>
+          <summary>Public demonstration receipts</summary>
+          <div id="receipts"></div>
+        </details>
+      </section>
+    </main>
+    <footer>Stable Studionet · 61999 <a id="contract">View contract ↗</a></footer>
+    <div id="status" role="status" hidden></div>
+    <dialog id="providers">
+      <form method="dialog"><button>Close ×</button></form>
+      <h3>Member wallet</h3>
+      <div id="choices"></div>
+    </dialog>
+    <dialog id="create">
+      <form method="dialog"><button>Close ×</button></form>
+      <h2>New assembly</h2>
+      <p>
+        You hold the first seat. Invite two other wallet addresses. Costs and seats are fixed after creation.
+      </p>
+      <form id="new">
+        <label>Second member<input name="second" required pattern="0x[0-9a-fA-F]{40}" /></label
+        ><label>Third member<input name="third" required pattern="0x[0-9a-fA-F]{40}" /></label>
+        <div class="costs">
+          <label>Garden<input type="number" min="1" max="36" name="garden" required value="15" /></label
+          ><label>Books<input type="number" min="1" max="36" name="books" required value="9" /></label
+          ><label>Benches<input type="number" min="1" max="36" name="benches" required value="20" /></label>
+        </div>
+        <button>Convene assembly ↗</button>
+      </form>
+    </dialog>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
